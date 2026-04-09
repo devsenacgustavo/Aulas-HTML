@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catalogo - HTML puro</title>
+  </head>
+  <body>
+    <header id="topo">
+      <h1>Catalogo de produtos</h1>
+      <p>
+        Exemplo de navegação por âncora de formulario de pedido usando apenas
+        HTML.
+      </p>
+      <nav aria-label="menu do site">
+        <ul>
+          <li><a href="#catalogo">Catálogo</a></li>
+          <li><a href="#pedido">pedido</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="catalogo">
+        <h2>catálogo</h2>
+        <ol>
+          <li id="produto1">
+            <h3>produto 1 - monitor</h3>
+            <p>monitor lenovo 21' - thinkvision</p>
+            <img
+              src="https://p1-ofp.static.pub/medias/25676889149_P32p-30_202303090201521679332867617.png"
+              alt="produto 1 - monitor"
+            />
+            <p><a href="#pedido">Ver detalhes e pedir</a></p>
+          </li>
+          <li id="produto2">
+            <h3>Produto 2 - teclado USB</h3>
+            <p>Teclado Lenovo USB preto</p>
+            <img
+              src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT858GQqgsxm4b0V1Hgtvxr4tR64ZvX6T39hwWZs-EponQSFFzCkvVeytrOsSYw2K7tDNaXjb71hpu-EBje9bMrZmZL6CsOltz1f7W0Rutluz18mOQP_dlzItSONlkShm8-BvkOVQ&usqp=CAc"
+              alt="Teclado Lenovo USB preto"
+            />
+            <p><a href="#pedido">Ver detalhes e pedir</a></p>
+          </li>
+        </ol>
+      </section>
+      <section id="pedido">
+        <h2>Fazer pedido</h2>
+        <form>
+          <p>
+            <label for="produto">Escolha o produto:</label><br />
+            <select name="produto" id="produto" required>
+              <option value="">Selacione</option>
+              <option value="monitor">Monitor</option>
+              <option value="teclado">Teclado</option>
+            </select>
+          </p>
+          <p>
+            <label for="quantidade">Quantidade</label><br />
+            <input
+              type="number"
+              id="quantidade"
+              name="quantidade"
+              min="1"
+              required
+            />
+          </p>
+          <p>
+            <label for="#">Forma de pagamento</label><br />
+            <input
+              type="radio"
+              id="pix"
+              name="pagamento"
+              value="pix"
+              required
+            />
+            <label for="pix">Pix</label><br />
+
+            <input type="radio" id="cartão" name="pagamento" required />
+            <label for="cartão">Cartão</label><br />
+
+            <input type="radio" id="boleto" name="pagamento" required />
+            <label for="boleto">Boleto</label>
+          </p>
+
+          <p>
+            <input type="checkbox" id="novidades" name="novidades" />
+            <label for="novidades">Aceito receber novidades</label>
+          </p>
+
+          <p>
+            <button type="submit">Finalizar pedido</button>
+          </p>
+        </form>
+      </section>
+
+      <section id="contato">
+        <h2>Contatos</h2>
+
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Canal</th>
+              <th scope="col">Informações</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>E-mail</td>
+              <td>contato@exemplo.com</td>
+            </tr>
+            <tr>
+              <td>Telefone</td>
+              <td>(00) 0000-0000</td>
+            </tr>
+            <tr>
+              <td>Endereço</td>
+              <td>Rua A,101</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+    <p><a href="#topo">Voltar ao topo</a></p>
+    <footer>
+      <p>&copy; 2026 - Catálogo HTML puro</p>
+    </footer>
+  </body>
+</html>
